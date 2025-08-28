@@ -1,0 +1,9 @@
+[flyway]
+environment = "local"
+locations = ["filesystem:/home/guybrush/Store/Dev/Boolean/UK/Fortnox 2/Code/test/mvc-db-demo/migrations"]  # Path to your migration scripts
+
+[environments.local]
+url = "jdbc:postgresql://localhost:4432/mvc-db-demo"  # JDBC URL for localhost PostgreSQL
+user = "admin"
+password = "admin"
+defaultSchema = true

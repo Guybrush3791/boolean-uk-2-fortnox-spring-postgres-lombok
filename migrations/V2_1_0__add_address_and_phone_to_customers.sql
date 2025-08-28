@@ -1,0 +1,3 @@
+ALTER TABLE customer
+ADD COLUMN address TEXT,
+ADD COLUMN phone VARCHAR(20);
